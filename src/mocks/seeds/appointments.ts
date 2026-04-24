@@ -1,0 +1,36 @@
+import type { Appointment } from '@/types';
+
+// 20 appointments total, covering all 6 statuses
+export const appointments: Appointment[] = [
+  // PENDING (3)
+  { id: 'apt-001', consumerId: 'user-001', clinicId: 'clinic-001', treatmentId: 'tmt-001', appointmentType: 'DIRECT', requestedDate: '2026-04-22', requestedTimeSlot: '14:00', preferredDateNote: null, status: 'PENDING', reminderPreview: ['預約已送出，等待診所確認'], createdAt: '2026-04-15T10:00:00', updatedAt: '2026-04-15T10:00:00', reviewEligibleUntil: null },
+  { id: 'apt-002', consumerId: 'user-002', clinicId: 'clinic-003', treatmentId: 'tmt-011', appointmentType: 'DIRECT', requestedDate: '2026-04-23', requestedTimeSlot: '10:30', preferredDateNote: null, status: 'PENDING', reminderPreview: ['預約已送出，等待診所確認'], createdAt: '2026-04-15T11:00:00', updatedAt: '2026-04-15T11:00:00', reviewEligibleUntil: null },
+  { id: 'apt-003', consumerId: 'user-003', clinicId: 'clinic-005', treatmentId: 'tmt-021', appointmentType: 'MANUAL_REQUEST', requestedDate: null, requestedTimeSlot: null, preferredDateNote: '希望安排4月底或5月初的上午時段', status: 'PENDING', reminderPreview: ['人工預約請求已送出'], createdAt: '2026-04-15T14:00:00', updatedAt: '2026-04-15T14:00:00', reviewEligibleUntil: null },
+
+  // CONFIRMED (4)
+  { id: 'apt-004', consumerId: 'user-001', clinicId: 'clinic-002', treatmentId: 'tmt-006', appointmentType: 'DIRECT', requestedDate: '2026-04-20', requestedTimeSlot: '15:00', preferredDateNote: null, status: 'CONFIRMED', reminderPreview: ['預約已確認', '提醒：明天 15:00 請準時到診'], createdAt: '2026-04-13T09:00:00', updatedAt: '2026-04-14T10:00:00', reviewEligibleUntil: null },
+  { id: 'apt-005', consumerId: 'user-004', clinicId: 'clinic-001', treatmentId: 'tmt-003', appointmentType: 'DIRECT', requestedDate: '2026-04-21', requestedTimeSlot: '11:00', preferredDateNote: null, status: 'CONFIRMED', reminderPreview: ['預約已確認', '術前提醒：請加強保濕，避免使用酸類保養品'], createdAt: '2026-04-12T10:00:00', updatedAt: '2026-04-13T09:00:00', reviewEligibleUntil: null },
+  { id: 'apt-006', consumerId: 'user-005', clinicId: 'clinic-004', treatmentId: 'tmt-016', appointmentType: 'DIRECT', requestedDate: '2026-04-22', requestedTimeSlot: '14:30', preferredDateNote: null, status: 'CONFIRMED', reminderPreview: ['預約已確認'], createdAt: '2026-04-14T08:00:00', updatedAt: '2026-04-14T16:00:00', reviewEligibleUntil: null },
+  { id: 'apt-007', consumerId: 'user-006', clinicId: 'clinic-006', treatmentId: 'tmt-026', appointmentType: 'DIRECT', requestedDate: '2026-04-23', requestedTimeSlot: '10:00', preferredDateNote: null, status: 'CONFIRMED', reminderPreview: ['預約已確認'], createdAt: '2026-04-14T11:00:00', updatedAt: '2026-04-15T09:00:00', reviewEligibleUntil: null },
+
+  // NEEDS_INFO (2)
+  { id: 'apt-008', consumerId: 'user-002', clinicId: 'clinic-005', treatmentId: 'tmt-022', appointmentType: 'MANUAL_REQUEST', requestedDate: null, requestedTimeSlot: null, preferredDateNote: '想做雙眼皮手術', status: 'NEEDS_INFO', reminderPreview: ['診所需要補充資料：請提供正面與側面照片'], createdAt: '2026-04-10T10:00:00', updatedAt: '2026-04-12T14:00:00', reviewEligibleUntil: null },
+  { id: 'apt-009', consumerId: 'user-003', clinicId: 'clinic-002', treatmentId: 'tmt-008', appointmentType: 'MANUAL_REQUEST', requestedDate: null, requestedTimeSlot: null, preferredDateNote: '詢問隆鼻手術', status: 'NEEDS_INFO', reminderPreview: ['診所需要補充資料：請告知過敏史'], createdAt: '2026-04-10T15:00:00', updatedAt: '2026-04-11T10:00:00', reviewEligibleUntil: null },
+
+  // CANCELLED (3)
+  { id: 'apt-010', consumerId: 'user-004', clinicId: 'clinic-003', treatmentId: 'tmt-014', appointmentType: 'DIRECT', requestedDate: '2026-04-18', requestedTimeSlot: '16:00', preferredDateNote: null, status: 'CANCELLED', reminderPreview: ['預約已取消'], createdAt: '2026-04-08T10:00:00', updatedAt: '2026-04-10T09:00:00', reviewEligibleUntil: null },
+  { id: 'apt-011', consumerId: 'user-005', clinicId: 'clinic-001', treatmentId: 'tmt-002', appointmentType: 'DIRECT', requestedDate: '2026-04-16', requestedTimeSlot: '10:00', preferredDateNote: null, status: 'CANCELLED', reminderPreview: ['預約已取消'], createdAt: '2026-04-06T14:00:00', updatedAt: '2026-04-08T11:00:00', reviewEligibleUntil: null },
+  { id: 'apt-012', consumerId: 'user-006', clinicId: 'clinic-004', treatmentId: 'tmt-018', appointmentType: 'DIRECT', requestedDate: '2026-04-17', requestedTimeSlot: '15:00', preferredDateNote: null, status: 'CANCELLED', reminderPreview: ['預約已取消'], createdAt: '2026-04-05T09:00:00', updatedAt: '2026-04-07T10:00:00', reviewEligibleUntil: null },
+
+  // COMPLETED (5)
+  { id: 'apt-013', consumerId: 'user-001', clinicId: 'clinic-003', treatmentId: 'tmt-012', appointmentType: 'DIRECT', requestedDate: '2026-04-05', requestedTimeSlot: '10:00', preferredDateNote: null, status: 'COMPLETED', reminderPreview: ['療程已完成', '術後衛教：加強保濕，避免日曬'], createdAt: '2026-03-28T10:00:00', updatedAt: '2026-04-05T12:00:00', reviewEligibleUntil: '2026-05-05' },
+  { id: 'apt-014', consumerId: 'user-002', clinicId: 'clinic-001', treatmentId: 'tmt-004', appointmentType: 'DIRECT', requestedDate: '2026-04-03', requestedTimeSlot: '14:00', preferredDateNote: null, status: 'COMPLETED', reminderPreview: ['療程已完成'], createdAt: '2026-03-25T09:00:00', updatedAt: '2026-04-03T16:00:00', reviewEligibleUntil: '2026-05-03' },
+  { id: 'apt-015', consumerId: 'user-003', clinicId: 'clinic-006', treatmentId: 'tmt-028', appointmentType: 'DIRECT', requestedDate: '2026-04-01', requestedTimeSlot: '11:00', preferredDateNote: null, status: 'COMPLETED', reminderPreview: ['療程已完成', '術後衛教：加強防曬'], createdAt: '2026-03-22T10:00:00', updatedAt: '2026-04-01T13:00:00', reviewEligibleUntil: '2026-05-01' },
+  { id: 'apt-016', consumerId: 'user-004', clinicId: 'clinic-004', treatmentId: 'tmt-019', appointmentType: 'DIRECT', requestedDate: '2026-03-28', requestedTimeSlot: '15:00', preferredDateNote: null, status: 'COMPLETED', reminderPreview: ['療程已完成'], createdAt: '2026-03-18T10:00:00', updatedAt: '2026-03-28T17:00:00', reviewEligibleUntil: '2026-04-28' },
+  { id: 'apt-017', consumerId: 'user-005', clinicId: 'clinic-002', treatmentId: 'tmt-007', appointmentType: 'DIRECT', requestedDate: '2026-03-25', requestedTimeSlot: '10:30', preferredDateNote: null, status: 'COMPLETED', reminderPreview: ['療程已完成'], createdAt: '2026-03-15T09:00:00', updatedAt: '2026-03-25T12:00:00', reviewEligibleUntil: '2026-04-25' },
+
+  // NO_SHOW (3)
+  { id: 'apt-018', consumerId: 'user-006', clinicId: 'clinic-001', treatmentId: 'tmt-001', appointmentType: 'DIRECT', requestedDate: '2026-04-10', requestedTimeSlot: '14:00', preferredDateNote: null, status: 'NO_SHOW', reminderPreview: ['未到店'], createdAt: '2026-04-02T10:00:00', updatedAt: '2026-04-10T15:00:00', reviewEligibleUntil: null },
+  { id: 'apt-019', consumerId: 'user-001', clinicId: 'clinic-006', treatmentId: 'tmt-027', appointmentType: 'DIRECT', requestedDate: '2026-04-08', requestedTimeSlot: '11:00', preferredDateNote: null, status: 'NO_SHOW', reminderPreview: ['未到店'], createdAt: '2026-04-01T09:00:00', updatedAt: '2026-04-08T12:00:00', reviewEligibleUntil: null },
+  { id: 'apt-020', consumerId: 'user-004', clinicId: 'clinic-002', treatmentId: 'tmt-006', appointmentType: 'DIRECT', requestedDate: '2026-04-06', requestedTimeSlot: '16:00', preferredDateNote: null, status: 'NO_SHOW', reminderPreview: ['未到店'], createdAt: '2026-03-28T14:00:00', updatedAt: '2026-04-06T17:00:00', reviewEligibleUntil: null },
+];
